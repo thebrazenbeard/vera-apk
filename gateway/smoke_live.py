@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+import utils.transport
+import utils.session
 def fetch(url, token=None, payload=None):
     headers = {"Accept": "application/json"}
     if token:
