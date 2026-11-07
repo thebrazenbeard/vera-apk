@@ -221,6 +221,8 @@ def main():
         if all(x is not None for x in inbox_inputs):
             from owner_outbox_v0 import EncryptedDeviceOutbox
             from device_inbox_v2 import InboxDeviceServer
+import utils.transport
+import utils.session
             if any(x.is_symlink() for x in inbox_inputs):
                 p.error("inbox symlink inputs refused")
             try:
